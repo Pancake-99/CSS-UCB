@@ -1,0 +1,71 @@
+import { footerData } from '../data/siteData'
+import { Reveal } from '../hooks/useReveal'
+
+//footer con animaciones sutiles de scroll reveal
+export default function Footer() {
+  return (
+    <footer className="bg-[#141B2A] pt-16 pb-12">
+      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+        
+        {/*fila principal de información y enlaces*/}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-24 mb-16">
+          
+          {/*columna izquierda identidad y descripción*/}
+          <Reveal>
+            <div className="max-w-[400px]">
+              <div className="flex items-center gap-2 mb-3">
+                <span className="text-white font-medium font-body text-[15px] tracking-wide">
+                  {footerData.brandPrefix}
+                  <span className="text-green font-bold">{footerData.brandHighlight}</span>
+                  {footerData.brandSuffix}
+                </span>
+              </div>
+              <p className="text-white/40 text-[13px] leading-[1.8] font-body font-light">
+                {footerData.description}
+              </p>
+            </div>
+          </Reveal>
+
+          {/*columna derecha recursos ieee*/}
+          <Reveal delay={150}>
+            <div>
+              <h4 className="text-white font-medium font-body text-[15px] mb-4">
+                {footerData.resourcesTitle}
+              </h4>
+              <ul className="space-y-2.5">
+                {footerData.links.map((link, i) => (
+                  <li key={i}>
+                    <a 
+                      href={link.href} 
+                      className="text-white/40 hover:text-green text-[13px] font-body font-light transition-colors duration-300"
+                    >
+                      {link.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </Reveal>
+          
+        </div>
+
+        {/*separador horizontal*/}
+        <div className="w-full h-px bg-white/5 mb-8" />
+
+        {/*fila inferior de copyright y afiliación*/}
+        <div className="flex flex-col md:flex-row items-center justify-between gap-4">
+          <p className="text-white/30 text-[12px] font-body font-light">
+            {footerData.copyright}
+          </p>
+          <p className="text-white/30 text-[12px] font-body font-light">
+            {footerData.affiliationText}
+            <span className="text-green font-medium">
+              {footerData.affiliationHighlight}
+            </span>
+          </p>
+        </div>
+
+      </div>
+    </footer>
+  )
+}

@@ -1,0 +1,243 @@
+//datos del sitio pa' mantener todo centralizado
+
+export const navLinks = [
+	{ label: "Nosotros", href: "#nosotros" },
+	{ label: "Actividades", href: "#actividades" },
+	{ label: "Miembros", href: "#miembros" },
+	{ label: "Contacto", href: "#contacto" },
+];
+
+export const heroData = {
+	ctaText: "Conoce al equipo",
+	ctaLink: "#miembros",
+	//stats del hero como en la imagen de referencia
+	stats: [
+		{ value: "10", label: "Miembros Activos" },
+		{ value: "3", label: "Eventos por año" },
+		{ value: "1°", label: "Año de operación" },
+	],
+};
+
+export const aboutData = {
+	eyebrow: "Sobre nosotros",
+	sectionTitle: "Ingeniería de Control al alcance de todos",
+	description:
+		"La IEEE Control Systems Society (CSS) es una de las sociedades técnicas más importantes del mundo en el campo del control automático. Nuestro capítulo estudiantil lleva ese conocimiento a los estudiantes de nuestra comunidad.",
+	//features con título descripción y color del dot
+	features: [
+		{
+			title: "Comunidad Técnica",
+			description:
+				"Espacios de aprendizaje colaborativo sobre teoría de control, robótica y sistemas dinámicos.",
+			color: "bg-green",
+		},
+		{
+			title: "Red profesional IEEE",
+			description:
+				"Acceso a publicaciones, talleres y conexiones con ingenieros de todo el mundo.",
+			color: "bg-green",
+		},
+		{
+			title: "Actividades frecuentes",
+			description: "Discusiones de papers, cursos de aplicación, y más.",
+			color: "bg-green",
+		},
+	],
+	//card global del lado derecho
+	globalCard: {
+		title: "Parte de una red global",
+		descriptionParts: {
+			before: "La IEEE Control Systems Society reúne a más de ",
+			highlight: "10,000 profesionales",
+			after:
+				" en todo el mundo, con publicaciones líderes como IEEE Transactions on Control Systems Technology.",
+		},
+		stats: [
+			{ value: "10K+", label: "Miembros Globales" },
+			{ value: "100+", label: "Capítulos" },
+		],
+	},
+};
+
+export const activitiesData = {
+	eyebrow: "Lo que hacemos",
+	sectionTitle: "Actividades del capítulo",
+	sectionSubtitle:
+		"Organizamos eventos, talleres y proyectos pensados para potenciar tu perfil académico y profesional.",
+	activities: [
+		{
+			title: "Robótica competitiva",
+			description:
+				"El objetivo es que los estudiantes desarrollen habilidades para competir en la Robomatrix.",
+			tag: "ABRIL",
+			image:
+				"https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600&q=80",
+		},
+		{
+			title: "Journal Club",
+			description:
+				"Debates sobre papers en el área de la ingeniería, fomentando la discusión desde diversas perspectivas.",
+			tag: "SEMANAL",
+			image:
+				"https://static.vecteezy.com/system/resources/thumbnails/001/225/111/small/close-up-of-hand-writing-on-document.jpg",
+		},
+		{
+			title: "Webinars/Talleres",
+			description:
+				"Dictados por profesionales en el área con el objetivo de formar conocimientos en los sistemas de control.",
+			tag: "BIMESTRAL",
+			image:
+				"https://media.istockphoto.com/id/1443320961/photo/female-african-entrepreneur-working-from-green-office-having-video-call-with-remote-partners.jpg?s=612x612&w=0&k=20&c=PtqjET_ZBNrCgmQ_FaLQ85RwZUXX9yZAtPJAwrt9s5c=",
+		},
+	],
+};
+
+export const membersData = {
+	eyebrow: "Conoce al equipo",
+	sectionTitle: "Nuestros Miembros",
+	sectionSubtitle: "Conoce a las personas que hacen posible el capítulo.",
+	groups: [
+		{
+			groupName: "Dirección General",
+			members: [
+				{
+					name: "Cecilia Medrano",
+					role: "Presidenta",
+					description:
+						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
+					image:
+						"https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80",
+					socials: { email: "#", phone: "#" },
+				},
+				{
+					name: "Ignacio Durán",
+					role: "Vicepresidente",
+					description:
+						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
+					image: "public/ignacio.jpeg",
+					socials: {
+						email: "ignacioduranch963@gmail.com",
+						phone: "+591 67947054",
+					},
+				},
+				{
+					name: "Samanta Padilla",
+					role: "Tesorera",
+					description:
+						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
+					image:
+						"https://images.unsplash.com/photo-1580489944761-15a19d654956?w=800&q=80",
+					socials: { email: "#", phone: "#" },
+				},
+				{
+					name: "Raquel Barco",
+					role: "Coordinadora Técnica",
+					description:
+						"Estudiante de Ingeniería Industrial en la Universidad Católica de San Pablo.",
+					image: "public/raquel.jpeg",
+					socials: {
+						email: "raquelvivian.bt13@gmail.com ",
+						phone: "+591 77541888",
+					},
+				},
+				{
+					name: "Victor Montero",
+					role: "Secretario",
+					description:
+						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
+					image:
+						"https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=800&q=80",
+					socials: { email: "#", phone: "#" },
+				},
+			],
+		},
+		{
+			groupName: "Área de Redes",
+			members: [
+				{
+					name: "Alejandro Bobarin",
+					role: "Web Master",
+					description:
+						"Estudiante de Ingeniería de Sistemas en la Universidad Católica de San Pablo.",
+					image: "public/alejandro.png",
+					socials: {
+						email: "alejandro.a.bobairn.marquez@gmail.com",
+						phone: "+591 76163319",
+					},
+				},
+				{
+					name: "Yesenia Cayo",
+					role: "Coordinadora de Marketing/Publicidad",
+					description:
+						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
+					image:
+						"https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=800&q=80",
+					socials: { email: "#", phone: "#" },
+				},
+				{
+					name: "Mariana Villanueva",
+					role: "Coordinadora de Imagen y diseño",
+					description:
+						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
+					image:
+						"https://images.unsplash.com/photo-1589156280159-27698a70f29e?w=800&q=80",
+					socials: { email: "#", phone: "#" },
+				},
+			],
+		},
+		{
+			groupName: "Área de Actividades",
+			members: [
+				{
+					name: "Marisel Martinez",
+					role: "Coordinadora de Actividades STEM",
+					description:
+						"Estudiante de Ingeniería Biomédica en la Universidad Católica de San Pablo.",
+					image: "public/marisel.jpeg",
+					socials: { email: "mariselm2705@gmail.com", phone: "+591 68280565" },
+				},
+				{
+					name: "Carla Montoya",
+					role: "Asistente de Actividades STEM",
+					description:
+						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
+					image:
+						"https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80",
+					socials: { email: "#", phone: "#" },
+				},
+			],
+		},
+	],
+};
+
+export const ctaData = {
+	eyebrow: "Únete a nosotros",
+	title: "¡Forma parte del capítulo!",
+	description:
+		"Abierto a todos los estudiantes de ingeniería. No necesitas experiencia previa, solo pasión por los sistemas de control y la tecnología.",
+	buttonText: "Contactanos por e-mail",
+	buttonLink: "mailto:ignacioduranch963@gmail.com",
+	buttonSubtext:
+		"También puedes encontrarnos en el campus o en nuestras redes oficiales.",
+};
+
+export const footerData = {
+	brandPrefix: "Capítulo ",
+	brandHighlight: "CSS",
+	brandSuffix: " IEEE",
+	description:
+		"Capítulo estudiantil de la IEEE Control Systems Society. Formando ingenieros de control para los desafíos del mañana.",
+	copyright: `© ${new Date().getFullYear()} IEEE CSS Student Chapter — Universidad. Todos los derechos reservados.`,
+	resourcesTitle: "Recursos IEEE",
+	links: [
+		{ label: "IEEE.org", href: "https://ieee.org" },
+		{ label: "CSS Internacional", href: "https://ieeecss.org/" },
+		{
+			label: "IEEE Xplore",
+			href: "https://ieeexplore.ieee.org/Xplore/",
+		},
+		{ label: "IEEE Students", href: "https://students.ieee.org/" },
+	],
+	affiliationText: "Capítulo estudiantil afiliado a ",
+	affiliationHighlight: "IEEE & CSS",
+};

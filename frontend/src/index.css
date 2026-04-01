@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/*paleta oficial + tipografías del capítulo*/
+@theme {
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body: 'Open Sans', sans-serif;
+  --color-navy: #1F2A44;
+  --color-navy-light: #2a3655;
+  --color-blue: #3E6A8C;
+  --color-blue-light: #4d7fa3;
+  --color-green: #6FAF8F;
+  --color-green-light: #7fc4a0;
+  --color-sage: #A9C8A0;
+  --color-ice: #E8EEF2;
+  --color-ice-dark: #dce4ea;
+}
+
+/*scroll suave pa' la navegación*/
+html {
+  scroll-behavior: smooth;
+}
+
+/*tipografía base open sans pa' body*/
+body {
+  font-family: 'Open Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/*scrollbar que combine con el tema*/
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1F2A44;
+}
+::-webkit-scrollbar-thumb {
+  background: #3E6A8C;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4d7fa3;
+}
