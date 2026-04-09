@@ -106,15 +106,15 @@ export const membersData = {
 					description:
 						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
 					image:
-						"https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80",
-					socials: { email: "#", phone: "#" },
+						"/ceci.jpg",
+					socials: { email: "cmedrano@ucb.edu.bo", phone: "+591 62894722" },
 				},
 				{
 					name: "Ignacio Durán",
 					role: "Vicepresidente",
 					description:
 						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
-					image: "public/ignacio.jpeg",
+					image: "/ignacio.jpeg",
 					socials: {
 						email: "ignacioduranch963@gmail.com",
 						phone: "+591 67947054",
@@ -124,30 +124,30 @@ export const membersData = {
 					name: "Samanta Padilla",
 					role: "Tesorera",
 					description:
-						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
+						"Estudiante de Ingeniería Biomédica en la Universidad Católica de San Pablo.",
 					image:
-						"https://images.unsplash.com/photo-1580489944761-15a19d654956?w=800&q=80",
-					socials: { email: "#", phone: "#" },
+						"https://png.pngtree.com/png-vector/20250512/ourmid/pngtree-default-avatar-profile-icon-gray-placeholder-vector-png-image_16213764.png",
+					socials: { email: "06samanta@gmail.com", phone: "+591 72324067" },
 				},
 				{
 					name: "Raquel Barco",
 					role: "Coordinadora Técnica",
 					description:
 						"Estudiante de Ingeniería Industrial en la Universidad Católica de San Pablo.",
-					image: "public/raquel.jpeg",
+					image: "/raquel.jpeg",
 					socials: {
 						email: "raquelvivian.bt13@gmail.com ",
 						phone: "+591 77541888",
 					},
 				},
 				{
-					name: "Victor Montero",
+					name: "Víctor Montero",
 					role: "Secretario",
 					description:
 						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
 					image:
-						"https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=800&q=80",
-					socials: { email: "#", phone: "#" },
+						"/victor.jpg",
+					socials: { email: "andi853361@gmail.com", phone: "+591 67331447" },
 				},
 			],
 		},
@@ -159,7 +159,7 @@ export const membersData = {
 					role: "Web Master",
 					description:
 						"Estudiante de Ingeniería de Sistemas en la Universidad Católica de San Pablo.",
-					image: "public/alejandro.png",
+					image: "/ale.jpg",
 					socials: {
 						email: "alejandro.a.bobairn.marquez@gmail.com",
 						phone: "+591 76163319",
@@ -169,10 +169,10 @@ export const membersData = {
 					name: "Yesenia Cayo",
 					role: "Coordinadora de Marketing/Publicidad",
 					description:
-						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
+						"Estudiante de Ingeniería en Innovación Empresarial en la Universidad Católica de San Pablo.",
 					image:
-						"https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=800&q=80",
-					socials: { email: "#", phone: "#" },
+						"https://png.pngtree.com/png-vector/20250512/ourmid/pngtree-default-avatar-profile-icon-gray-placeholder-vector-png-image_16213764.png",
+					socials: { email: "yeseniacayoenriquezz@gmail.com", phone: "+591 73896724" },
 				},
 				{
 					name: "Mariana Villanueva",
@@ -180,7 +180,7 @@ export const membersData = {
 					description:
 						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
 					image:
-						"https://images.unsplash.com/photo-1589156280159-27698a70f29e?w=800&q=80",
+						"https://png.pngtree.com/png-vector/20250512/ourmid/pngtree-default-avatar-profile-icon-gray-placeholder-vector-png-image_16213764.png",
 					socials: { email: "#", phone: "#" },
 				},
 			],
@@ -193,17 +193,17 @@ export const membersData = {
 					role: "Coordinadora de Actividades STEM",
 					description:
 						"Estudiante de Ingeniería Biomédica en la Universidad Católica de San Pablo.",
-					image: "public/marisel.jpeg",
+					image: "/marisel.jpeg",
 					socials: { email: "mariselm2705@gmail.com", phone: "+591 68280565" },
 				},
 				{
 					name: "Carla Montoya",
 					role: "Asistente de Actividades STEM",
 					description:
-						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
+						"Estudiante de Ingeniería Biomédica en la Universidad Católica de San Pablo.",
 					image:
-						"https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80",
-					socials: { email: "#", phone: "#" },
+						"/carla.jpg",
+					socials: { email: "Carlita.daniela.montoya@gmail.com", phone: "+591 63389768" },
 				},
 			],
 		},
