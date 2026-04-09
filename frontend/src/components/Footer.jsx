@@ -14,10 +14,11 @@ export default function Footer() {
           <Reveal>
             <div className="max-w-[400px]">
               <div className="flex items-center gap-2 mb-3">
-                <span className="text-white font-medium font-body text-[15px] tracking-wide">
+                <span className="text-white font-medium font-body text-[15px]">
                   {footerData.brandPrefix}
-                  <span className="text-green font-bold">{footerData.brandHighlight}</span>
-                  {footerData.brandSuffix}
+                  <span className="text-green font-bold">
+                    {footerData.brandHighlight}{footerData.brandSuffix}
+                  </span>
                 </span>
               </div>
               <p className="text-white/40 text-[13px] leading-[1.8] font-body font-light">
@@ -62,6 +63,19 @@ export default function Footer() {
             <span className="text-green font-medium">
               {footerData.affiliationHighlight}
             </span>
+            {footerData.affiliationSuffix && (
+              <>
+                {footerData.affiliationSuffix}
+                <a 
+                  href={footerData.affiliationLinkHref} 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="text-green hover:text-green-light transition-colors font-medium"
+                >
+                  {footerData.affiliationLinkText}
+                </a>
+              </>
+            )}
           </p>
         </div>
 

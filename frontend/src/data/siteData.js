@@ -227,7 +227,7 @@ export const footerData = {
 	brandSuffix: " IEEE",
 	description:
 		"Capítulo estudiantil de la IEEE Control Systems Society. Formando ingenieros de control para los desafíos del mañana.",
-	copyright: `© ${new Date().getFullYear()} IEEE CSS Student Chapter — Universidad. Todos los derechos reservados.`,
+	copyright: `© ${new Date().getFullYear()} IEEE CSS Student Chapter — Universidad Católica San Pablo. Todos los derechos reservados.`,
 	resourcesTitle: "Recursos IEEE",
 	links: [
 		{ label: "IEEE.org", href: "https://ieee.org" },
@@ -240,4 +240,7 @@ export const footerData = {
 	],
 	affiliationText: "Capítulo estudiantil afiliado a ",
 	affiliationHighlight: "IEEE & CSS",
+	affiliationSuffix: ", y a la ",
+	affiliationLinkText: "UCB",
+	affiliationLinkHref: "https://lpz.ucb.edu.bo/",
 };

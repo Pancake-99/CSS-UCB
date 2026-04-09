@@ -38,7 +38,7 @@ export default function Navbar() {
 								Control Systems Society
 							</span>
 							<span className="text-navy/30 mx-2">|</span>
-							<span className="text-navy/70 text-sm font-medium">U.C.B.</span>
+							<span className="text-navy text-sm font-medium">U.C.B.</span>
 						</div>
 					</a>
 
