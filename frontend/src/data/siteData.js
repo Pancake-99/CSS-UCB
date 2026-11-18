@@ -1,10 +1,32 @@
 //datos del sitio pa' mantener todo centralizado
 
+//simuladores interactivos que viven fuera del sitio (se abren en otra pestaña)
+export const simulatorLinks = [
+	{
+		label: "Tanque de agua",
+		description: "Control de nivel de líquido en un tanque.",
+		href: "https://water-tank-six.vercel.app/",
+	},
+	{
+		label: "Bola y viga",
+		description: "Equilibra una bola sobre una viga inclinable.",
+		href: "https://control-sim2-rfnj.vercel.app/ball-beam/",
+	},
+	{
+		label: "Aterrizaje de cohete",
+		description: "Descenso controlado con empuje variable.",
+		href: "https://control-sim2-rfnj.vercel.app/rocket-landing/",
+	},
+];
+
+//los items con "items" se renderizan como dropdown destacado en el navbar
 export const navLinks = [
 	{ label: "Nosotros", href: "#nosotros" },
 	{ label: "Actividades", href: "#actividades" },
+	{ label: "Galería", href: "#galeria" },
 	{ label: "Miembros", href: "#miembros" },
 	{ label: "Contacto", href: "#contacto" },
+	{ label: "Simuladores", items: simulatorLinks },
 ];
 
 export const heroData = {
@@ -89,6 +111,53 @@ export const activitiesData = {
 			image:
 				"https://media.istockphoto.com/id/1443320961/photo/female-african-entrepreneur-working-from-green-office-having-video-call-with-remote-partners.jpg?s=612x612&w=0&k=20&c=PtqjET_ZBNrCgmQ_FaLQ85RwZUXX9yZAtPJAwrt9s5c=",
 		},
+		{
+			title: "Taller de procesos estocásticos ITEC",
+			description:
+				"Ponentes internacionales hablando sobre procesos estocásticos.",
+			tag: "SEPTIEMBRE",
+			image:
+				"https://sites.usc.edu/quann/files/2019/09/atrias_stepping_stones.jpg",
+		},
+	],
+};
+
+export const galleryData = {
+	eyebrow: "Nuestros Momentos",
+	sectionTitle: "Galería de Eventos",
+	sectionSubtitle:
+		"Revive los mejores momentos de nuestros talleres, competencias y reuniones.",
+	photos: [
+		{
+			id: 1,
+			url: "/Gallery/Inaguracion/Inauguración/inauguracion-1.jpeg",
+			alt: "Inauguración Capítulo CSS 1",
+		},
+		{
+			id: 2,
+			url: "/Gallery/Inaguracion/Inauguración/inauguracion-2.jpeg",
+			alt: "Inauguración Capítulo CSS 2",
+		},
+		{
+			id: 3,
+			url: "/Gallery/Inaguracion/Inauguración/inauguracion-3.jpeg",
+			alt: "Inauguración Capítulo CSS 3",
+		},
+		{
+			id: 4,
+			url: "/Gallery/Inaguracion/Inauguración/inauguracion-4.jpeg",
+			alt: "Inauguración Capítulo CSS 4",
+		},
+		{
+			id: 5,
+			url: "/Gallery/Inaguracion/Inauguración/inauguracion-5.jpeg",
+			alt: "Inauguración Capítulo CSS 5",
+		},
+		{
+			id: 6,
+			url: "/Gallery/Inaguracion/Inauguración/inauguracion-6.jpeg",
+			alt: "Inauguración Capítulo CSS 6",
+		},
 	],
 };
 
@@ -98,6 +167,20 @@ export const membersData = {
 	sectionSubtitle: "Conoce a las personas que hacen posible el capítulo.",
 	groups: [
 		{
+			groupName: "Docente Coordinador",
+			members: [
+				{
+					name: "Andres Leonardo Gutierrez Rocha",
+					role: "Coordinador",
+					description:
+						"Lic. en Ingenieria Mecatrónica. Docente en la Universidad Católica de San Pablo.",
+					image:
+						"/inge.jpg",
+					socials: { email: "andresguti.0023@gmail.com", phone: "" },
+				},
+			],
+		},
+		{
 			groupName: "Dirección General",
 			members: [
 				{
@@ -106,7 +189,7 @@ export const membersData = {
 					description:
 						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
 					image:
-						"/ceci.jpg",
+						"/ceci_photoshoot.webp",
 					socials: { email: "cmedrano@ucb.edu.bo", phone: "+591 62894722" },
 				},
 				{
@@ -114,7 +197,7 @@ export const membersData = {
 					role: "Vicepresidente",
 					description:
 						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
-					image: "/ignacio.jpeg",
+					image: "/igna_photoshoot.webp",
 					socials: {
 						email: "ignacioduranch963@gmail.com",
 						phone: "+591 67947054",
@@ -126,7 +209,7 @@ export const membersData = {
 					description:
 						"Estudiante de Ingeniería Biomédica en la Universidad Católica de San Pablo.",
 					image:
-						"https://png.pngtree.com/png-vector/20250512/ourmid/pngtree-default-avatar-profile-icon-gray-placeholder-vector-png-image_16213764.png",
+						"/sam_photoshoot.webp",
 					socials: { email: "06samanta@gmail.com", phone: "+591 72324067" },
 				},
 				{
@@ -134,7 +217,7 @@ export const membersData = {
 					role: "Coordinadora Técnica",
 					description:
 						"Estudiante de Ingeniería Industrial en la Universidad Católica de San Pablo.",
-					image: "/raquel.jpeg",
+					image: "/raquel_photoshoot.webp",
 					socials: {
 						email: "raquelvivian.bt13@gmail.com ",
 						phone: "+591 77541888",
@@ -146,7 +229,7 @@ export const membersData = {
 					description:
 						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
 					image:
-						"/victor.jpg",
+						"/victor_photoshoot.webp",
 					socials: { email: "andi853361@gmail.com", phone: "+591 67331447" },
 				},
 			],
@@ -159,7 +242,7 @@ export const membersData = {
 					role: "Web Master",
 					description:
 						"Estudiante de Ingeniería de Sistemas en la Universidad Católica de San Pablo.",
-					image: "/ale.jpg",
+					image: "/ale_photoshoot.webp",
 					socials: {
 						email: "alejandro.a.bobairn.marquez@gmail.com",
 						phone: "+591 76163319",
@@ -171,7 +254,7 @@ export const membersData = {
 					description:
 						"Estudiante de Ingeniería en Innovación Empresarial en la Universidad Católica de San Pablo.",
 					image:
-						"https://png.pngtree.com/png-vector/20250512/ourmid/pngtree-default-avatar-profile-icon-gray-placeholder-vector-png-image_16213764.png",
+						"/yes_photoshoot.webp",
 					socials: { email: "yeseniacayoenriquezz@gmail.com", phone: "+591 73896724" },
 				},
 				{
@@ -180,8 +263,8 @@ export const membersData = {
 					description:
 						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
 					image:
-						"https://png.pngtree.com/png-vector/20250512/ourmid/pngtree-default-avatar-profile-icon-gray-placeholder-vector-png-image_16213764.png",
-					socials: { email: "#", phone: "#" },
+						"/mari_photoshoot.webp",
+					socials: { email: "marianamvc18@gmail.com", phone: "+591 70425719" },
 				},
 			],
 		},
@@ -193,7 +276,7 @@ export const membersData = {
 					role: "Coordinadora de Actividades STEM",
 					description:
 						"Estudiante de Ingeniería Biomédica en la Universidad Católica de San Pablo.",
-					image: "/marisel.jpeg",
+					image: "/marisel_photoshoot.webp",
 					socials: { email: "mariselm2705@gmail.com", phone: "+591 68280565" },
 				},
 				{
@@ -202,7 +285,7 @@ export const membersData = {
 					description:
 						"Estudiante de Ingeniería Biomédica en la Universidad Católica de San Pablo.",
 					image:
-						"/carla.jpg",
+						"/carla_photoshoot.webp",
 					socials: { email: "Carlita.daniela.montoya@gmail.com", phone: "+591 63389768" },
 				},
 			],
@@ -216,7 +299,7 @@ export const ctaData = {
 	description:
 		"Abierto a todos los estudiantes de ingeniería. No necesitas experiencia previa, solo pasión por los sistemas de control y la tecnología.",
 	buttonText: "Contactanos por e-mail",
-	buttonLink: "mailto:ignacioduranch963@gmail.com",
+	buttonLink: "mailto:ieeecssucb@gmail.com",
 	buttonSubtext:
 		"También puedes encontrarnos en el campus o en nuestras redes oficiales.",
 };

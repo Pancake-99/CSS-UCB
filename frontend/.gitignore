@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# originales de alta resolución del photoshoot (se sirven como .webp desde public/)
+photos-originals

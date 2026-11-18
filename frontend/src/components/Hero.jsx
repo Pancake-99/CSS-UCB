@@ -7,7 +7,7 @@ export default function Hero() {
 	return (
 		<section
 			id="inicio"
-			className="relative min-h-screen flex items-center overflow-hidden bg-navy"
+			className="relative min-h-hero flex items-center overflow-hidden bg-navy"
 		>
 			{/*malla de brazo robótico animada*/}
 			<div className="absolute inset-0 pointer-events-none overflow-hidden">

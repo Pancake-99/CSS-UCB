@@ -41,3 +41,28 @@ body {
 ::-webkit-scrollbar-thumb:hover {
   background: #4d7fa3;
 }
+
+/*--- ajustes de compatibilidad con safari / ios ---*/
+
+/*el navbar es fixed (56px + 3px de la línea gradiente): sin esto los anchors
+  dejan el título de cada sección escondido debajo de la barra*/
+section[id] {
+  scroll-margin-top: 72px;
+}
+
+/*safari en ios mide 100vh con las barras retraídas, así que el hero quedaba
+  más alto que la pantalla visible y la flecha de abajo caía bajo la toolbar.
+  100svh es la altura chica (con barras a la vista); vh queda de fallback*/
+.min-h-hero {
+  min-height: 100vh;
+}
+@supports (height: 100svh) {
+  .min-h-hero {
+    min-height: 100svh;
+  }
+}
+
+/*red de seguridad pa' que nada provoque scroll horizontal en mobile*/
+body {
+  overflow-x: hidden;
+}

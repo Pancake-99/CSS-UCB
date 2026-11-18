@@ -88,7 +88,7 @@ function MemberCard({ name, role, description, image, socials }) {
       
       {/*background image*/}
       <img 
-        src={image} 
+        src={image?.startsWith('http') ? image : `${import.meta.env.BASE_URL}${image?.startsWith('/') ? image.slice(1) : image}`} 
         alt={name}
         className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" 
       />

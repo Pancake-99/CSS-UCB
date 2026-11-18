@@ -46,7 +46,7 @@ function ActivityCard({ title, description, tag, image }) {
       {/*imagen a la derecha*/}
       <div className="absolute right-0 top-0 w-[50%] sm:w-[55%] h-full">
         <img
-          src={image}
+          src={image?.startsWith('http') ? image : `${import.meta.env.BASE_URL}${image?.startsWith('/') ? image.slice(1) : image}`}
           alt={title}
           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
         />
@@ -55,7 +55,7 @@ function ActivityCard({ title, description, tag, image }) {
       </div>
 
       {/*tarjeta de contenido en la izquierda*/}
-      <div className="relative w-[65%] sm:w-[60%] h-full bg-white rounded-r-[24px] md:rounded-r-[32px] flex flex-col p-6 sm:p-8 z-10 shadow-[8px_0_30px_rgba(0,0,0,0.06)]">
+      <div className="relative w-[65%] sm:w-[60%] h-full bg-gradient-to-r from-[#f5f4f0] to-white rounded-r-[24px] md:rounded-r-[32px] flex flex-col p-6 sm:p-8 z-10 shadow-[8px_0_30px_rgba(0,0,0,0.06)]">
         
         <h3 className="text-navy font-semibold font-heading text-[13px] sm:text-[14px] tracking-[0.15em] uppercase mb-4 mt-2">
           {title}
@@ -64,12 +64,6 @@ function ActivityCard({ title, description, tag, image }) {
         <p className="text-navy/50 text-[11px] sm:text-[12px] leading-[1.8] font-body mb-6 max-w-[95%]">
           {description}
         </p>
-        
-        <div className="mt-auto mb-2">
-          <span className="inline-block px-5 py-2 rounded-full bg-[#edf1f5] text-navy/70 text-[10px] sm:text-[11px] font-bold font-heading tracking-widest uppercase">
-            {tag}
-          </span>
-        </div>
         
       </div>
     </div>

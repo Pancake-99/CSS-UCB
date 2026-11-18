@@ -2,6 +2,7 @@ import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import About from './components/About'
 import Activities from './components/Activities'
+import Gallery from './components/Gallery'
 import Members from './components/Members'
 import CallToAction from './components/CallToAction'
 import Footer from './components/Footer'
@@ -15,6 +16,7 @@ export default function App() {
         <Hero />
         <About />
         <Activities />
+        <Gallery />
         <Members />
         <CallToAction />
       </main>
