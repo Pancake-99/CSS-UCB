@@ -19,6 +19,15 @@ export const simulatorLinks = [
 	},
 ];
 
+//redes oficiales del capítulo (se usan en navbar, cta y footer)
+export const socialLinks = {
+	instagram: {
+		label: "Instagram",
+		handle: "@ieee_css_ucb",
+		href: "https://www.instagram.com/ieee_css_ucb/",
+	},
+};
+
 //los items con "items" se renderizan como dropdown destacado en el navbar
 export const navLinks = [
 	{ label: "Nosotros", href: "#nosotros" },
@@ -34,7 +43,7 @@ export const heroData = {
 	ctaLink: "#miembros",
 	//stats del hero como en la imagen de referencia
 	stats: [
-		{ value: "10", label: "Miembros Activos" },
+		{ value: "13", label: "Miembros Activos" },
 		{ value: "3", label: "Eventos por año" },
 		{ value: "1°", label: "Año de operación" },
 	],
@@ -111,14 +120,15 @@ export const activitiesData = {
 			image:
 				"https://media.istockphoto.com/id/1443320961/photo/female-african-entrepreneur-working-from-green-office-having-video-call-with-remote-partners.jpg?s=612x612&w=0&k=20&c=PtqjET_ZBNrCgmQ_FaLQ85RwZUXX9yZAtPJAwrt9s5c=",
 		},
-		{
-			title: "Taller de procesos estocásticos ITEC",
-			description:
-				"Ponentes internacionales hablando sobre procesos estocásticos.",
-			tag: "SEPTIEMBRE",
-			image:
-				"https://sites.usc.edu/quann/files/2019/09/atrias_stepping_stones.jpg",
-		},
+		//oculto hasta tener fotos propias del taller (ya se realizó)
+		// {
+		// 	title: "Taller de procesos estocásticos ITEC",
+		// 	description:
+		// 		"Ponentes internacionales hablando sobre procesos estocásticos.",
+		// 	tag: "SEPTIEMBRE",
+		// 	image:
+		// 		"https://sites.usc.edu/quann/files/2019/09/atrias_stepping_stones.jpg",
+		// },
 	],
 };
 
@@ -130,32 +140,32 @@ export const galleryData = {
 	photos: [
 		{
 			id: 1,
-			url: "/Gallery/Inaguracion/Inauguración/inauguracion-1.jpeg",
+			url: "Gallery/Inauguracion/Inauguración/inauguracion-1.jpeg",
 			alt: "Inauguración Capítulo CSS 1",
 		},
 		{
 			id: 2,
-			url: "/Gallery/Inaguracion/Inauguración/inauguracion-2.jpeg",
+			url: "Gallery/Inauguracion/Inauguración/inauguracion-2.jpeg",
 			alt: "Inauguración Capítulo CSS 2",
 		},
 		{
 			id: 3,
-			url: "/Gallery/Inaguracion/Inauguración/inauguracion-3.jpeg",
+			url: "Gallery/Inauguracion/Inauguración/inauguracion-3.jpeg",
 			alt: "Inauguración Capítulo CSS 3",
 		},
 		{
 			id: 4,
-			url: "/Gallery/Inaguracion/Inauguración/inauguracion-4.jpeg",
+			url: "Gallery/Inauguracion/Inauguración/inauguracion-4.jpeg",
 			alt: "Inauguración Capítulo CSS 4",
 		},
 		{
 			id: 5,
-			url: "/Gallery/Inaguracion/Inauguración/inauguracion-5.jpeg",
+			url: "Gallery/Inauguracion/Inauguración/inauguracion-5.jpeg",
 			alt: "Inauguración Capítulo CSS 5",
 		},
 		{
 			id: 6,
-			url: "/Gallery/Inaguracion/Inauguración/inauguracion-6.jpeg",
+			url: "Gallery/Inauguracion/Inauguración/inauguracion-6.jpeg",
 			alt: "Inauguración Capítulo CSS 6",
 		},
 	],
@@ -173,7 +183,7 @@ export const membersData = {
 					name: "Andres Leonardo Gutierrez Rocha",
 					role: "Coordinador",
 					description:
-						"Lic. en Ingenieria Mecatrónica. Docente en la Universidad Católica de San Pablo.",
+						"Lic. en Ingenieria Mecatrónica. Docente en la Universidad Católica San Pablo.",
 					image:
 						"/inge.jpg",
 					socials: { email: "andresguti.0023@gmail.com", phone: "" },
@@ -187,7 +197,7 @@ export const membersData = {
 					name: "Cecilia Medrano",
 					role: "Presidenta",
 					description:
-						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
+						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica San Pablo.",
 					image:
 						"/ceci_photoshoot.webp",
 					socials: { email: "cmedrano@ucb.edu.bo", phone: "+591 62894722" },
@@ -196,7 +206,7 @@ export const membersData = {
 					name: "Ignacio Durán",
 					role: "Vicepresidente",
 					description:
-						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
+						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica San Pablo.",
 					image: "/igna_photoshoot.webp",
 					socials: {
 						email: "ignacioduranch963@gmail.com",
@@ -207,7 +217,7 @@ export const membersData = {
 					name: "Samanta Padilla",
 					role: "Tesorera",
 					description:
-						"Estudiante de Ingeniería Biomédica en la Universidad Católica de San Pablo.",
+						"Estudiante de Ingeniería Biomédica en la Universidad Católica San Pablo.",
 					image:
 						"/sam_photoshoot.webp",
 					socials: { email: "06samanta@gmail.com", phone: "+591 72324067" },
@@ -216,10 +226,10 @@ export const membersData = {
 					name: "Raquel Barco",
 					role: "Coordinadora Técnica",
 					description:
-						"Estudiante de Ingeniería Industrial en la Universidad Católica de San Pablo.",
+						"Estudiante de Ingeniería Industrial en la Universidad Católica San Pablo.",
 					image: "/raquel_photoshoot.webp",
 					socials: {
-						email: "raquelvivian.bt13@gmail.com ",
+						email: "raquelvivian.bt13@gmail.com",
 						phone: "+591 77541888",
 					},
 				},
@@ -227,7 +237,7 @@ export const membersData = {
 					name: "Víctor Montero",
 					role: "Secretario",
 					description:
-						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
+						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica San Pablo.",
 					image:
 						"/victor_photoshoot.webp",
 					socials: { email: "andi853361@gmail.com", phone: "+591 67331447" },
@@ -241,10 +251,10 @@ export const membersData = {
 					name: "Alejandro Bobarin",
 					role: "Web Master",
 					description:
-						"Estudiante de Ingeniería de Sistemas en la Universidad Católica de San Pablo.",
+						"Estudiante de Ingeniería de Sistemas en la Universidad Católica San Pablo.",
 					image: "/ale_photoshoot.webp",
 					socials: {
-						email: "alejandro.a.bobairn.marquez@gmail.com",
+						email: "alejandro.a.bobarin.marquez@gmail.com",
 						phone: "+591 76163319",
 					},
 				},
@@ -252,7 +262,7 @@ export const membersData = {
 					name: "Yesenia Cayo",
 					role: "Coordinadora de Marketing/Publicidad",
 					description:
-						"Estudiante de Ingeniería en Innovación Empresarial en la Universidad Católica de San Pablo.",
+						"Estudiante de Ingeniería en Innovación Empresarial en la Universidad Católica San Pablo.",
 					image:
 						"/yes_photoshoot.webp",
 					socials: { email: "yeseniacayoenriquezz@gmail.com", phone: "+591 73896724" },
@@ -261,7 +271,7 @@ export const membersData = {
 					name: "Mariana Villanueva",
 					role: "Coordinadora de Imagen y diseño",
 					description:
-						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica de San Pablo.",
+						"Estudiante de Ingeniería Mecatrónica en la Universidad Católica San Pablo.",
 					image:
 						"/mari_photoshoot.webp",
 					socials: { email: "marianamvc18@gmail.com", phone: "+591 70425719" },
@@ -275,7 +285,7 @@ export const membersData = {
 					name: "Marisel Martinez",
 					role: "Coordinadora de Actividades STEM",
 					description:
-						"Estudiante de Ingeniería Biomédica en la Universidad Católica de San Pablo.",
+						"Estudiante de Ingeniería Biomédica en la Universidad Católica San Pablo.",
 					image: "/marisel_photoshoot.webp",
 					socials: { email: "mariselm2705@gmail.com", phone: "+591 68280565" },
 				},
@@ -283,7 +293,7 @@ export const membersData = {
 					name: "Carla Montoya",
 					role: "Asistente de Actividades STEM",
 					description:
-						"Estudiante de Ingeniería Biomédica en la Universidad Católica de San Pablo.",
+						"Estudiante de Ingeniería Biomédica en la Universidad Católica San Pablo.",
 					image:
 						"/carla_photoshoot.webp",
 					socials: { email: "Carlita.daniela.montoya@gmail.com", phone: "+591 63389768" },
@@ -298,8 +308,9 @@ export const ctaData = {
 	title: "¡Forma parte del capítulo!",
 	description:
 		"Abierto a todos los estudiantes de ingeniería. No necesitas experiencia previa, solo pasión por los sistemas de control y la tecnología.",
-	buttonText: "Contactanos por e-mail",
+	buttonText: "Contáctanos por e-mail",
 	buttonLink: "mailto:ieeecssucb@gmail.com",
+	instagramText: "Síguenos en Instagram",
 	buttonSubtext:
 		"También puedes encontrarnos en el campus o en nuestras redes oficiales.",
 };

@@ -1,5 +1,6 @@
-import { ctaData } from '../data/siteData'
+import { ctaData, socialLinks } from '../data/siteData'
 import { Reveal } from '../hooks/useReveal'
+import InstagramIcon from './InstagramIcon'
 
 //sección join/cta con animaciones reveal y gradiente radial
 export default function CallToAction() {
@@ -50,6 +51,16 @@ export default function CallToAction() {
                   className="w-full flex items-center justify-center px-10 py-4 rounded-full bg-green hover:bg-[#7FC4A0] text-navy text-[14px] md:text-[15px] font-medium font-body transition-all duration-300 shadow-[0_4px_24px_rgba(111,175,143,0.15)] hover:shadow-[0_8px_32px_rgba(111,175,143,0.3)] hover:-translate-y-0.5"
                 >
                   {ctaData.buttonText}
+                </a>
+                <a
+                  href={socialLinks.instagram.href}
+                  id="cta-instagram"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-3 w-full flex items-center justify-center gap-2.5 px-10 py-4 rounded-full border border-white/15 text-white/90 text-[14px] md:text-[15px] font-medium font-body transition-all duration-300 hover:border-green hover:text-green hover:-translate-y-0.5"
+                >
+                  <InstagramIcon size={18} />
+                  {ctaData.instagramText}
                 </a>
                 <p className="mt-5 text-[#8A9DB0] text-[12px] md:text-[13px] text-center font-body font-light leading-[1.7] max-w-[85%]">
                   {ctaData.buttonSubtext}

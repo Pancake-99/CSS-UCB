@@ -31,7 +31,7 @@ export default function Gallery() {
             <Reveal key={photo.id} delay={100 + (i % 3) * 100}>
               <div className="break-inside-avoid overflow-hidden rounded-[20px] group relative shadow-sm hover:shadow-xl transition-all duration-500">
                 <img
-                  src={photo.url}
+                  src={`${import.meta.env.BASE_URL}${photo.url}`}
                   alt={photo.alt}
                   className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   loading="lazy"

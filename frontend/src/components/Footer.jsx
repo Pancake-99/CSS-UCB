@@ -1,5 +1,6 @@
-import { footerData } from '../data/siteData'
+import { footerData, socialLinks } from '../data/siteData'
 import { Reveal } from '../hooks/useReveal'
+import InstagramIcon from './InstagramIcon'
 
 //footer con animaciones sutiles de scroll reveal
 export default function Footer() {
@@ -24,6 +25,21 @@ export default function Footer() {
               <p className="text-white/40 text-[13px] leading-[1.8] font-body font-light">
                 {footerData.description}
               </p>
+              {/*instagram del capítulo*/}
+              <a
+                href={socialLinks.instagram.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${socialLinks.instagram.label} ${socialLinks.instagram.handle}`}
+                className="group mt-6 inline-flex items-center gap-3 text-white/40 hover:text-green transition-colors duration-300"
+              >
+                <span className="w-9 h-9 rounded-full border border-white/10 flex items-center justify-center transition-all duration-300 group-hover:border-green group-hover:bg-green group-hover:text-navy">
+                  <InstagramIcon size={16} />
+                </span>
+                <span className="text-[13px] font-body font-light">
+                  {socialLinks.instagram.handle}
+                </span>
+              </a>
             </div>
           </Reveal>
 

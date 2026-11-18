@@ -1,6 +1,12 @@
 import { useState, useEffect, useRef } from "react";
 import { Menu, X, ChevronDown, ExternalLink } from "lucide-react";
-import { navLinks } from "../data/siteData";
+import { navLinks, socialLinks } from "../data/siteData";
+import InstagramIcon from "./InstagramIcon";
+
+//ids de las secciones enlazadas en el navbar, en el mismo orden que la página
+const sectionIds = navLinks
+	.filter((link) => link.href?.startsWith("#"))
+	.map((link) => link.href.slice(1));
 
 //navbar que replica el diseño oficial del capítulo ieee css
 export default function Navbar() {
@@ -8,12 +14,40 @@ export default function Navbar() {
 	const [scrolled, setScrolled] = useState(false);
 	//submenú abierto dentro del menú mobile
 	const [openSub, setOpenSub] = useState(null);
+	//sección visible ahora mismo pa' resaltar su link
+	const [active, setActive] = useState(null);
 
-	//detectar scroll pa' agregar sombra
+	//detectar scroll pa' agregar sombra y saber en qué sección estamos
 	useEffect(() => {
-		const handleScroll = () => setScrolled(window.scrollY > 20);
-		window.addEventListener("scroll", handleScroll);
-		return () => window.removeEventListener("scroll", handleScroll);
+		const handleScroll = () => {
+			setScrolled(window.scrollY > 20);
+
+			//al llegar al fondo la última sección (contacto) puede no alcanzar la
+			//línea de referencia, así que se marca directo
+			const atBottom =
+				window.innerHeight + window.scrollY >=
+				document.documentElement.scrollHeight - 4;
+			if (atBottom) {
+				setActive(sectionIds[sectionIds.length - 1]);
+				return;
+			}
+
+			//la activa es la última sección cuyo borde superior pasó el 35% de la pantalla
+			const line = window.innerHeight * 0.35;
+			let current = null;
+			for (const id of sectionIds) {
+				const el = document.getElementById(id);
+				if (el && el.getBoundingClientRect().top <= line) current = id;
+			}
+			setActive(current);
+		};
+		handleScroll();
+		window.addEventListener("scroll", handleScroll, { passive: true });
+		window.addEventListener("resize", handleScroll);
+		return () => {
+			window.removeEventListener("scroll", handleScroll);
+			window.removeEventListener("resize", handleScroll);
+		};
 	}, []);
 
 	//cerrar todo cuando se cierra el menú mobile
@@ -30,7 +64,7 @@ export default function Navbar() {
 		>
 			{/*barra principal*/}
 			<div className="bg-white">
-				<div className="max-w-7xl mx-auto px-4 lg:px-8 flex items-center justify-between h-[56px]">
+				<div className="max-w-7xl mx-auto px-4 lg:px-8 flex items-center justify-between gap-6 h-[56px]">
 					{/*logo + marca*/}
 					<a href="#inicio" className="flex items-center gap-2 sm:gap-3 min-w-0">
 						{/*width/height explícitos: safari no resuelve un w-full contra un
@@ -55,7 +89,7 @@ export default function Navbar() {
 					</a>
 
 					{/*links centrales de navegación*/}
-					<ul className="hidden lg:flex items-center gap-7">
+					<ul className="hidden lg:flex items-center gap-5 xl:gap-7">
 						{navLinks.map((link) =>
 							link.items ? (
 								<li key={link.label}>
@@ -65,9 +99,22 @@ export default function Navbar() {
 								<li key={link.label}>
 									<a
 										href={link.href}
-										className="text-[13px] text-navy/70 hover:text-navy transition-colors duration-200 font-medium font-body"
+										aria-current={active === link.href.slice(1) ? "location" : undefined}
+										className={`relative text-[13px] transition-colors duration-200 font-medium font-body ${
+											active === link.href.slice(1)
+												? "text-navy"
+												: "text-navy/70 hover:text-navy"
+										}`}
 									>
 										{link.label}
+										{/*subrayado verde de la sección activa*/}
+										<span
+											className={`absolute left-0 right-0 -bottom-[7px] h-[2px] rounded-full bg-green transition-all duration-300 ${
+												active === link.href.slice(1)
+													? "opacity-100 scale-x-100"
+													: "opacity-0 scale-x-0"
+											}`}
+										/>
 									</a>
 								</li>
 							)
@@ -75,27 +122,44 @@ export default function Navbar() {
 					</ul>
 
 					{/*links de la derecha*/}
-					<div className="hidden lg:flex items-center gap-6">
+					{/*en lg (1024px) no caben los links internacionales sin pisar la marca:
+					  se muestran desde xl y siguen disponibles en el footer*/}
+					<div className="hidden lg:flex items-center gap-6 shrink-0">
 						<a
 							href="https://www.ieee.org/"
-							className="text-[12px] text-navy/50 hover:text-navy/80 transition-colors font-medium font-body"
+							target="_blank"
+							rel="noopener noreferrer"
+							className="hidden xl:inline whitespace-nowrap text-[12px] text-navy/50 hover:text-navy/80 transition-colors font-medium font-body"
 						>
 							IEEE Internacional
 						</a>
 						<a
 							href="https://ieeecss.org/"
-							className="text-[12px] text-navy/50 hover:text-navy/80 transition-colors font-medium font-body"
+							target="_blank"
+							rel="noopener noreferrer"
+							className="hidden xl:inline whitespace-nowrap text-[12px] text-navy/50 hover:text-navy/80 transition-colors font-medium font-body"
 						>
 							CSS Internacional
 						</a>
+						<a
+							href={socialLinks.instagram.href}
+							target="_blank"
+							rel="noopener noreferrer"
+							aria-label={socialLinks.instagram.label}
+							title={socialLinks.instagram.handle}
+							className="text-navy/50 hover:text-green transition-colors"
+						>
+							<InstagramIcon size={17} />
+						</a>
 					</div>
 
-					{/*botón hamburguesa*/}
+					{/*botón hamburguesa (padding pa' que el área táctil sea de ~42px)*/}
 					<button
 						id="mobile-menu-toggle"
-						className="lg:hidden shrink-0 text-navy/70 hover:text-navy transition-colors"
+						className="lg:hidden shrink-0 p-2.5 -mr-2.5 rounded-lg text-navy/70 hover:text-navy transition-colors"
 						onClick={() => (open ? closeMobile() : setOpen(true))}
 						aria-label="Toggle menu"
+						aria-expanded={open}
 					>
 						{open ? <X size={22} /> : <Menu size={22} />}
 					</button>
@@ -164,7 +228,12 @@ export default function Navbar() {
 							<li key={link.label}>
 								<a
 									href={link.href}
-									className="block text-navy/70 hover:text-navy transition-colors py-2.5 text-sm font-medium font-body"
+									aria-current={active === link.href.slice(1) ? "location" : undefined}
+									className={`block border-l-2 pl-3 transition-colors py-2.5 text-sm font-body ${
+										active === link.href.slice(1)
+											? "border-green text-navy font-semibold"
+											: "border-transparent text-navy/70 hover:text-navy font-medium"
+									}`}
 									onClick={closeMobile}
 								>
 									{link.label}
@@ -188,6 +257,15 @@ export default function Navbar() {
 							className="block text-navy/50 hover:text-navy/80 py-2 text-xs font-medium font-body"
 						>
 							CSS Internacional
+						</a>
+						<a
+							href={socialLinks.instagram.href}
+							target="_blank"
+							rel="noopener noreferrer"
+							className="flex items-center gap-2 text-navy/50 hover:text-green py-2 text-xs font-medium font-body"
+						>
+							<InstagramIcon size={14} />
+							{socialLinks.instagram.handle}
 						</a>
 					</li>
 				</ul>
