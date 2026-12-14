@@ -1,0 +1,4 @@
+# credenciales locales (FTP de producción, etc.)
+*.secrets.*
+.env
+.env.*
